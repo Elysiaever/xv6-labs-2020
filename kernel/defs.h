@@ -137,7 +137,8 @@ int             argstr(int, char*, int);
 int             argaddr(int, uint64 *);
 int             fetchstr(uint64, char*, int);
 int             fetchaddr(uint64, uint64*);
-void            syscall();
+void            syscall();uint64          proc_num(void);  // New add
+uint64          freebytes(void);  // New add
 
 // trap.c
 extern uint     ticks;
