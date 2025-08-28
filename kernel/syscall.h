@@ -20,3 +20,5 @@
 #define SYS_link   19
 #define SYS_mkdir  20
 #define SYS_close  21
+#define SYS_mmap 22   // 根据现有系统调用号顺序
+#define SYS_munmap 23
