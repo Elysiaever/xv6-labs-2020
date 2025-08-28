@@ -36,3 +36,6 @@ entry("getpid");
 entry("sbrk");
 entry("sleep");
 entry("uptime");
+
+entry("sigalarm");  # New add lab4_3
+entry("sigreturn");  # New add lab4_3

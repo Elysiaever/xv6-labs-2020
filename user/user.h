@@ -40,3 +40,6 @@ void free(void*);
 int atoi(const char*);
 int memcmp(const void *, const void *, uint);
 void *memcpy(void *, const void *, uint);
+
+int sigalarm(int ticks, void(*handler)());  // New add lab4_3
+int sigreturn(void);  // New add lab4_3
