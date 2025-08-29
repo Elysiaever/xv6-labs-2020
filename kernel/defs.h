@@ -182,7 +182,9 @@ int             vmprint(pagetable_t pagetable); // Ìí¼Óº¯ÊıÉùÃ÷
 pagetable_t kvminit_newpgtbl();
 void
     kvm_free_kernelpgtbl(pagetable_t);
-
+int kvmcopymappings(pagetable_t src, pagetable_t dst, uint64 start, uint64 sz);
+uint64
+kvmdealloc(pagetable_t pagetable, uint64 oldsz, uint64 newsz);
 // plic.c
 void            plicinit(void);
 void            plicinithart(void);
